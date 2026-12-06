@@ -18,7 +18,7 @@ The key needs the `exec` and `files` permissions.
 ## Run
 
 ```bash
-python data_analyst_agent.py data/sales.csv "Is there any month where a region's revenue dropped sharply versus its own trend?"
+python main.py data/sales.csv "Is there any month where a region's revenue dropped sharply versus its own trend?"
 ```
 
 `data/sales.csv` is synthetic: 12 months x 4 regions x 3 products, with the South region's sales dropping in June and July.

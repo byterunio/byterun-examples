@@ -3,7 +3,7 @@
     export BYTERUN_API_KEY=...        # or run `byterun login`
     export OPENAI_API_KEY=...
     pip install -r requirements.txt
-    python data_analyst_agent.py data/sales.csv "Which region is underperforming, and when did it start?"
+    python main.py data/sales.csv "Which region is underperforming, and when did it start?"
 
 How it works
   1. The CSV is uploaded to your ByteRun project's workspace.
