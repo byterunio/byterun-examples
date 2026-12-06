@@ -1,3 +1,6 @@
+# Copyright 2026 ByteRun.io
+# Licensed under the Apache License, Version 2.0; see the LICENSE file in the repository root.
+
 """A small data analyst agent: an OpenAI model plans and writes the code, ByteRun runs it.
 
     export BYTERUN_API_KEY=...        # or run `byterun login`
