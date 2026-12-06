@@ -1,3 +1,6 @@
+# Copyright 2026 ByteRun
+# Licensed under the Apache License, Version 2.0; see the LICENSE file in the repository root.
+
 """Hello, ByteRun: run your first Python on a remote project.
 
     byterun login                  # or: export BYTERUN_API_KEY=...

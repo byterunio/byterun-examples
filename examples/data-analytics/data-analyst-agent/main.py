@@ -1,3 +1,6 @@
+# Copyright 2026 ByteRun
+# Licensed under the Apache License, Version 2.0; see the LICENSE file in the repository root.
+
 from __future__ import annotations
 
 import argparse

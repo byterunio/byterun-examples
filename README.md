@@ -72,4 +72,4 @@ Contribution guidelines will be added to this repository. Until then, feel free 
 
 ## License
 
-[Apache License 2.0](LICENSE), the same license as the [Python SDK](https://github.com/byterunio/byterun-python).
+Copyright 2026 ByteRun. Licensed under the [Apache License 2.0](LICENSE), the same license as the [Python SDK](https://github.com/byterunio/byterun-python).
