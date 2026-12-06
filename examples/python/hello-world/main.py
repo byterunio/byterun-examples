@@ -1,4 +1,4 @@
-# Copyright 2026 ByteRun
+# Copyright 2026 ByteRun.io
 # Licensed under the Apache License, Version 2.0; see the LICENSE file in the repository root.
 
 """Hello, ByteRun: run your first Python on a remote project.
