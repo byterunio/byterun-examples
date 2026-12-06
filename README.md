@@ -4,7 +4,7 @@ Official examples for building Python applications and AI agents with [ByteRun](
 
 This repository will contain runnable examples showing how to build Python applications, data workflows, and AI agents on ByteRun.
 
-> **Status:** early. No examples have been published yet. The categories and roadmap below describe what is planned, and they will fill in over time.
+> **Status:** early. Two examples are published; the rest of the roadmap is planned.
 
 ## What is ByteRun?
 
@@ -25,7 +25,13 @@ These are planned categories. Examples will be added progressively.
 
 ## Getting started
 
-There are no examples to run yet. To start using ByteRun, see the SDK:
+Start with a published example below, or see the SDK:
+
+| Example | What it shows |
+|---|---|
+| [CSV analysis agent](examples/data-analytics/csv-analysis) | An OpenAI agent analyses a CSV by writing pandas code that runs on ByteRun, and downloads its charts. |
+| [Data analyst agent](examples/data-analytics/data-analyst-agent) | Combines SQL, uploaded files and generated data in one analysis, with charts and reports. |
+
 
 - [Python SDK](https://github.com/byterunio/byterun-python): installation instructions and API usage
 - [`byterun` on PyPI](https://pypi.org/project/byterun/): the published package
@@ -33,14 +39,14 @@ There are no examples to run yet. To start using ByteRun, see the SDK:
 
 ## Example roadmap
 
-All of the following are **planned**, not yet implemented. They are intentions, not commitments.
+Items marked done are published; the rest are **planned**, not yet implemented. They are intentions, not commitments.
 
 - **Hello World**: first remote Python execution.
 - **Remote Python**: execute Python workloads remotely.
 - **File Processing**: upload, process, and download files.
-- **CSV Analysis**: analyze datasets using remote Python.
+- **CSV Analysis** (done): analyze datasets using remote Python.
 - **SQL Analyst**: discover database schemas and execute SQL.
-- **Data Analyst Agent**: answer natural-language questions about data using an AI agent.
+- **Data Analyst Agent** (done): answer natural-language questions about data using an AI agent.
 - **OpenAI Agents Integration**: use ByteRun as the execution layer for an agent.
 - **LangGraph Integration**: integrate ByteRun into a graph-based agent workflow.
 

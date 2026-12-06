@@ -1,0 +1,2 @@
+byterun==0.0.7
+openai>=1.30.0
