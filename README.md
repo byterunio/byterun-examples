@@ -4,7 +4,7 @@ Official examples for building Python applications and AI agents with [ByteRun](
 
 This repository will contain runnable examples showing how to build Python applications, data workflows, and AI agents on ByteRun.
 
-> **Status:** early. Two examples are published; the rest of the roadmap is planned.
+> **Status:** early. Three examples are published; the rest of the roadmap is planned.
 
 ## What is ByteRun?
 
@@ -29,6 +29,7 @@ Start with a published example below, or see the SDK:
 
 | Example | What it shows |
 |---|---|
+| [Hello World](examples/python/hello-world) | Start a project, run Python remotely, keep state between calls, read errors. |
 | [CSV analysis agent](examples/data-analytics/csv-analysis) | An OpenAI agent analyses a CSV by writing pandas code that runs on ByteRun, and downloads its charts. |
 | [Data analyst agent](examples/data-analytics/data-analyst-agent) | Combines SQL, uploaded files and generated data in one analysis, with charts and reports. |
 
@@ -41,7 +42,7 @@ Start with a published example below, or see the SDK:
 
 Items marked done are published; the rest are **planned**, not yet implemented. They are intentions, not commitments.
 
-- **Hello World**: first remote Python execution.
+- **Hello World** (done): first remote Python execution.
 - **Remote Python**: execute Python workloads remotely.
 - **File Processing**: upload, process, and download files.
 - **CSV Analysis** (done): analyze datasets using remote Python.
