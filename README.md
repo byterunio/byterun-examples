@@ -69,3 +69,7 @@ Contribution guidelines will be added to this repository. Until then, feel free 
 - [ByteRun](https://byterun.io/)
 - [Python SDK](https://github.com/byterunio/byterun-python)
 - [PyPI](https://pypi.org/project/byterun/)
+
+## License
+
+[Apache License 2.0](LICENSE), the same license as the [Python SDK](https://github.com/byterunio/byterun-python).
